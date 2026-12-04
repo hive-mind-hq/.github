@@ -1,0 +1,19 @@
+name: Feature / idea
+description: Propose a new feature or idea
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's the idea?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Who is it for, and why does it matter?
+  - type: textarea
+    id: done
+    attributes:
+      label: How will we know it's done?

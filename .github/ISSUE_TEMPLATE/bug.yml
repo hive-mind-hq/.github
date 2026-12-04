@@ -1,0 +1,35 @@
+name: Bug
+description: Something is broken
+title: "fix: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: env
+    attributes:
+      label: Where did you see it?
+      options:
+        - Production (live)
+        - Staging (dev build)
+        - PR preview
+        - Local
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+  - type: input
+    id: link
+    attributes:
+      label: Link / screenshot
+      description: Page URL or Discord feedback post link.

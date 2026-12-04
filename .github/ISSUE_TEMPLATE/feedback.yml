@@ -1,0 +1,25 @@
+name: Feedback
+description: Reactions, UX notes, or suggestions (from Discord or testing)
+title: "feedback: "
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options:
+        - UX
+        - Bug
+        - Idea
+        - Question
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Link to the Discord feedback post, if any.

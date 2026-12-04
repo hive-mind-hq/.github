@@ -1,0 +1,102 @@
+# Hive Mind engineering guide
+
+How we build, review, and ship. It applies to every repo in this org unless a repo's `AGENTS.md` says otherwise. Keep it terse, follow it, and propose changes by PR.
+
+## 1. Branches
+
+```
+feat/x  fix/x  chore/x ──PR──> dev ──release PR──> main
+                              │                    │
+                          staging (dev build)   production (final build)
+```
+
+| Branch | Role | Deploys to |
+|---|---|---|
+| `main` | Production. Always the live, final build. Protected. | Vercel Production |
+| `dev` | Developer/staging build. Integration branch. Protected. | Vercel Preview, pinned to a stable staging alias |
+| `feat/<name>`, `fix/<name>`, `chore/<name>` | Short-lived work branches, cut from `dev`. Deleted after merge. | Vercel Preview (per-PR URL) |
+| `hotfix/<name>` | Urgent production fix, cut from `main`. | Vercel Preview |
+
+Rules:
+- No direct pushes to `main` or `dev`. Everything goes through a PR.
+- Keep feature branches small and short-lived (days, not weeks). Rebase or merge `dev` in often.
+- Branch names: lowercase, hyphens, optional issue number: `feat/12-share-button`.
+
+## 2. Vercel
+
+- `main` → **Production** (the custom/live domain).
+- `dev` → **Preview**, with a **stable staging alias** (e.g. `<project>-staging.vercel.app`) so testers always use one link.
+- Every PR → its own **Preview URL**. Vercel comments it on the PR; use it to review and gather feedback.
+- Connect the Vercel project to the GitHub repo so previews and deploys are automatic.
+- Environment variables: set separately per environment (Production / Preview / Development) in Vercel settings.
+
+## 3. Pull requests
+
+**Into `dev` (features, fixes, chores):**
+- CI green.
+- 1 review: a human, or another person's agent **with that human's sign-off**.
+- Author doesn't approve their own PR.
+- Squash-merge. The squash commit title must be a Conventional Commit.
+
+**Release: `dev` → `main`:**
+1. Open a release PR `dev` → `main`.
+2. Test on staging: check the staging link and review open feedback.
+3. Bump the version and update `CHANGELOG.md` in the same PR (or in a `chore/release-x.y.z` commit on `dev` before opening it).
+4. **1 human approval** is required. Agents can't approve or merge releases.
+5. **Merge commit** (not squash), so `main` and `dev` keep shared history.
+6. Tag `main` with `vX.Y.Z` (SemVer) and publish a GitHub Release with the changelog entry.
+
+**Hotfix (production is broken):**
+1. `hotfix/<name>` from `main` → PR into `main` → CI green + 1 human approval → merge commit.
+2. Tag a patch version (`vX.Y.Z+1`).
+3. **Back-merge `main` into `dev`** right away so the fix isn't lost on the next release.
+
+## 4. Commits and versioning
+
+**Conventional Commits:** `<type>(<scope>): <summary>`
+
+| Type | Use | Version bump |
+|---|---|---|
+| `feat:` | New feature | MINOR |
+| `fix:` | Bug fix | PATCH |
+| `perf:` | Performance | PATCH |
+| `docs:`, `chore:`, `ci:`, `refactor:`, `test:`, `style:` | No user-facing change | none |
+| `feat!:` / `BREAKING CHANGE:` footer | Breaking change | MAJOR |
+
+**SemVer:** `vMAJOR.MINOR.PATCH`. Before the first public release, stay on `0.y.z`.
+
+**Changelog:** `CHANGELOG.md` follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/): one section per version, grouped into Added / Changed / Fixed / Removed.
+
+## 5. Secrets
+
+- Secrets live **only** in Vercel and GitHub settings (env vars / Actions secrets). Never in code, commits, issues, PRs, or Discord.
+- `.env.example` lists variable **names** with empty or dummy values. Real `.env*` files are gitignored.
+- If a secret leaks: rotate it first, then clean up history.
+
+## 6. Feedback and decisions
+
+- **Feedback** goes in the project's Discord feedback forum (e.g. `#<project>-feedback`) or a GitHub issue using the Feedback template. Turn actionable feedback into a GitHub issue, then a `feat/` or `fix/` branch.
+- **Decisions made in Discord** get written into the repo: update `docs/context.md` (decisions summary) and, for big choices, add an ADR in `docs/decisions/`, through a PR. If it isn't in the repo, no one else's agent knows it.
+
+## 7. Discord deploy feed (setup later)
+
+- Create a Discord webhook in the project's deploys channel, then add `/github` to the end of its URL.
+- Add that URL as a GitHub webhook (repo or org level) with content type `application/json`, for push, pull request, issues, release, deployment, and deployment status events.
+- Discord formats the events into posts automatically. Vercel preview/production links arrive through the GitHub deployment events once Vercel is connected to the repo.
+
+## 8. Branch protection / rulesets (recommended)
+
+| Target | Rule |
+|---|---|
+| `main` | Require PR, 1 approval, CI status check, block force-push and deletion |
+| `dev` | Require PR, 1 approval, CI status check, block force-push and deletion |
+| `v*` tags | Restrict who can create/delete |
+
+**Plan limits:** on the GitHub **Free** plan, rulesets and branch protection can be **enforced on public repos only**. **Private repos on Free can't enforce them**, so until a repo is public or the org upgrades, these rules are enforced by convention and by each agent's `AGENTS.md` never-do list.
+
+## 9. Agent rules (all agents)
+
+- Read `AGENTS.md` and `docs/context.md` before working.
+- Work on a branch, open a PR, and never merge to `main`.
+- Update `docs/context.md` when you change status, make a decision, or resolve an open question.
+- Ask a human before destructive or irreversible actions (deleting branches, repos, data; changing settings or permissions).
