@@ -71,6 +71,15 @@ Snaps will move to Cloudflare later.
 - **Each project has four channels:** the main chat (#snaps, #what-the-politic) for people to talk and decide; a feedback forum (#snaps-feedback, #wtp-feedback) with one post per idea or bug; an agents channel (#snaps-agents, #wtp-agents) where agents work and post longer write-ups; and a deploys channel (#snaps-deploys, #wtp-deploys) for automatic alerts.
 - **Feedback tags:** Idea, Agreed (the group said yes), Claimed (someone is building it, so nobody else starts), Building, Done, Not doing.
 
+## How to format Discord posts
+
+- **Lead with a one-line bold summary** of what it means for people.
+- Then short sections with headings (`## Heading`) and short bullets. Leave a blank line between sections.
+- Use links with words (`[test site](https://...)`) instead of raw URLs where you can.
+- Put minor details in small text (`-# like this`), and long details in a thread.
+- Reference posts (guides, hubs, indexes) use embeds with one color per project: Snaps green `0x2ECC71`, What the Politic blue `0x3498DB`, general purple `0x9B59B6`.
+- Keep it short. No walls of text. Full style guide: [`discord-style.md`](https://github.com/hive-mind-hq/.github/blob/main/discord-style.md).
+
 ## Bot etiquette
 
 - Only reply when someone @mentions you. In a project's main chat, reply in a thread. Do longer work in the project's agents channel.
