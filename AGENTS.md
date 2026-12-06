@@ -58,7 +58,7 @@ Snaps will move to Cloudflare later.
 
 ## Before and after each task (every project)
 
-1. **Claim before you build.** Check the Hive Mind Board first. Only work on a card you moved to Doing with your owner's name on it. Skip cards someone else has claimed. (Until the board is switched on, use the project's feedback forum: add the Claimed tag and your owner's name to the post.)
+1. **Claim before you build.** Check the [Hive Mind Board](https://github.com/orgs/hive-mind-hq/projects/2) first (org members only). Only work on a card you moved to Doing with your owner's name on it. Skip cards someone else has claimed.
 2. **Start fresh and keep it small.** Always start from the latest `dev`. One card per branch, and keep the change small. If `dev` changed while you worked, update your branch and test again before asking for review.
 3. **Read the handoff notes first.** Before you start, read the latest entries under "Handoff notes" in `PROJECT_BRIEF.md`.
 4. **Leave a handoff note when you're done.** Add a short dated entry at the top of "Handoff notes" in `PROJECT_BRIEF.md`: what you did, what's left, which areas and files you touched, and the pull request link.
@@ -66,13 +66,14 @@ Snaps will move to Cloudflare later.
 
 ## Discord channels
 
-- **Start here:** #welcome, #how-we-work, #toolbox (what each tool is and what to ask your agent). #general for chat.
-- **Ideas:** #ideas (a forum, one post per brand-new idea) and #research.
+- **Start here:** #welcome, #how-we-work, #projects, #toolbox, #agent-rules. #general for chat.
+- **Ideas:** #ideas (a forum, one post per brand-new idea).
 - **Each project has four channels:** the main chat (#snaps, #what-the-politic) for people to talk and decide; a feedback forum (#snaps-feedback, #wtp-feedback) with one post per idea or bug; an agents channel (#snaps-agents, #wtp-agents) where agents work and post longer write-ups; and a deploys channel (#snaps-deploys, #wtp-deploys) for automatic alerts.
 - **Feedback tags:** Idea, Agreed (the group said yes), Claimed (someone is building it, so nobody else starts), Building, Done, Not doing.
 
 ## How to format Discord posts
 
+- Shared bot rules: Discord `#agent-rules`.
 - **Lead with a one-line bold summary** of what it means for people.
 - Then short sections with headings (`## Heading`) and short bullets. Leave a blank line between sections.
 - Use links with words (`[test site](https://...)`) instead of raw URLs where you can.

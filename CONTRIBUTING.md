@@ -100,7 +100,7 @@ Rules:
 - Work on a branch, open a PR, and never merge to `main`.
 - Update `PROJECT_BRIEF.md` when you finish, change status, make a decision, or resolve an open question.
 - Done means: it works on the preview link, someone else clicked through it, and the brief is updated.
-- Claim a card on the Hive Mind Board (move it to Doing with your owner's name) before building; skip claimed cards.
+- Claim a card on the [Hive Mind Board](https://github.com/orgs/hive-mind-hq/projects/2) (move it to Doing with your owner's name) before building; skip claimed cards.
 - Start from the latest `dev`; if `dev` moves, update your branch and re-test before review.
 - When done, add a dated handoff note to `PROJECT_BRIEF.md`: what was done, what's left, areas and files touched, PR link.
 - Unattended or overnight work stays an open PR with a preview link. Never merge it without a person's approval.
