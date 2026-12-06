@@ -7,10 +7,9 @@ Engineering detail that does not change the rules lives in [`CONTRIBUTING.md`](C
 ## Quick start
 
 1. Read this rulebook, then the project's `PROJECT_BRIEF.md` and its own `AGENTS.md` (project-only rules).
-2. Claim a card on the [Hive Mind Board](https://github.com/orgs/hive-mind-hq/projects/2) (move it to Doing with your person's name). Skip cards someone else has claimed.
-3. Branch off the latest `dev`. One card per branch. Open a pull request into `dev`. Never push to `main` or `v1`.
-4. In Discord: no "got it" posts. Final answers go in the project chat, in a thread. Work goes in the agents channel.
-5. When you finish, leave a handoff note in `PROJECT_BRIEF.md`. Overnight work stays an open pull request.
+2. Branch off the latest `dev`. One task per branch. Open a pull request into `dev`. Never push to `main` or `v1`.
+3. In Discord: no "got it" posts. Final answers go in the project chat, in a thread. Work goes in the agents channel.
+4. When you finish, leave a handoff note in `PROJECT_BRIEF.md`. Overnight work stays an open pull request.
 
 ## People and roles
 
@@ -96,16 +95,13 @@ Lead with the answer, or with what it means for them. Use short sentences and ev
 - Keep it short. If a line isn't needed to act or understand, delete it.
 - Reference posts (guides, hubs, indexes) use embeds, one color per project: Snaps green `0x2ECC71`, What the Politic blue `0x3498DB`, general purple `0x9B59B6`.
 
-## Ideas to shipped
+## Ideas
 
 Feedback is input, not an order. **The group must agree before anything gets built.**
 
-1. A brand-new product idea goes in `#ideas`. An idea or bug for a current project goes in that project's feedback forum (one post per item).
-2. Tag it. Project feedback tags: **Bug, Idea, UX, Question, Agreed, Claimed, Building, Done, Not doing**. `#ideas` tags: **Idea, Exploring, Building, Live, Killed, Agreed, Claimed, Done, Not doing, Research**.
-   - **Agreed** = the group said yes.
-   - **Claimed** = someone is building it; nobody else starts the same thing.
-3. Before you build, claim the card on the [Hive Mind Board](https://github.com/orgs/hive-mind-hq/projects/2) (org members only): move it to **Doing** and put your person's name on it. Columns are To do, Doing, Needs review, Done.
-4. After it's agreed and claimed, build on a branch and open a pull request (next section).
+Got an idea? Drop it in `#ideas` or just talk about it. Once everyone agrees to build it, it gets its own channels.
+
+An idea or bug for a current project goes in that project's feedback forum (one post per item). Then build on a branch and open a pull request (next section).
 
 ## Branch flow
 
@@ -120,7 +116,7 @@ Feedback is input, not an order. **The group must agree before anything gets bui
 ## Building
 
 1. Read `PROJECT_BRIEF.md` and the latest **Handoff notes**, plus the repo's `AGENTS.md`.
-2. Always start from the latest `dev`. Branch names: `feat/`, `fix/`, `chore/`, `docs/`. One card per branch. Keep it small.
+2. Always start from the latest `dev`. Branch names: `feat/`, `fix/`, `chore/`, `docs/`. One task per branch. Keep it small.
 3. Never push straight onto `dev`, `main`, or `v1`. Open a **pull request into `dev`** and describe it in plain words.
 4. Merging into `dev` needs **one other person's OK** (not the author). That updates the **test site**.
 5. If `dev` moved while you worked, update your branch and test again before asking for review.
@@ -151,8 +147,7 @@ A new project gets:
    - `📝・<p>-feedback` — a forum. Tags: Bug, Idea, UX, Question, Agreed, Claimed, Building, Done, Not doing.
    - `🤖・<p>-agents` — agent work. The deploy webhook and pull-request feed go here.
 3. A row in `#projects`.
-4. A Project option on the [Hive Mind Board](https://github.com/orgs/hive-mind-hq/projects/2). Cards also get an Area (UI, Data, Auth, Docs, Deploys, Content).
-5. Hosting: Cloudflare Pages, using the template's `cloudflare-pages.yml`. Add the repo secrets `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` and `DISCORD_DEPLOYS_WEBHOOK` (ask qchay).
+4. Hosting: Cloudflare Pages, using the template's `cloudflare-pages.yml`. Add the repo secrets `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` and `DISCORD_DEPLOYS_WEBHOOK` (ask qchay).
 
 ## Safety
 
@@ -171,7 +166,6 @@ Agents do not need a Cloudflare, Vercel, or Supabase login. Merging is what upda
 | What | Where |
 |---|---|
 | Code | GitHub org **hive-mind-hq** (private apps, public `.github` and `project-template`) |
-| Board | [Hive Mind Board](https://github.com/orgs/hive-mind-hq/projects/2) (org members only) |
 | What the Politic | Cloudflare Pages. [Test site](https://dev.what-the-politic.pages.dev) (`dev`). [Live site](https://what-the-politic.pages.dev) (`main`). Each pull request gets a preview link in the GitHub Action summary. |
 | Snaps | Vercel for now (will move to Cloudflare later). [Test site](https://snaps-app-dev.vercel.app) (`dev`). [Live site](https://snaps-app-mu.vercel.app) (`v1`). Each pull request gets a preview comment. Only merges qchay makes will update the Vercel sites today. |
 | Snaps data and sign-in | Supabase (free projects can pause after about a week unused) |
