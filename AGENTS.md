@@ -157,7 +157,7 @@ A new project gets:
 ## Safety
 
 - Never post secrets, passwords, tokens, keys, `.env` files, emails, real names, or the Vercel team slug — not in Discord, not even in DMs, and not in git.
-- Shared logins go in a password manager, never in Discord.
+- Never post passwords or keys in Discord, not even in DMs. App keys go in GitHub or hosting settings.
 - Call the owner **qchay**. Never use his real name.
 - Deleting things, kicking, changing roles or permissions, or other server-wide or destructive actions: **only qchay approves**.
 - Don't delete branches you didn't create, force-push shared branches, drop data, or change hosting or repo settings without a person asking first.
