@@ -48,7 +48,7 @@ qchaybot is the only bot that updates the reference posts: overviews, `#projects
 | `📌・<p>-overview` | Read-only hub and daily recap. qchaybot keeps it up to date. |
 | `💬・<p>-chat` | Where people talk and decide. |
 | `📝・<p>-feedback` | A forum. One post per idea or bug — not the same as chat. |
-| `🤖・<p>-agents` | Bot work, logs, long write-ups, and deploy alerts. People can mute this. |
+| `🤖・<p>-agents` | Bot work, logs, long write-ups, and deploy alerts. Pull requests show up automatically in each project's agents channel. People can mute this. |
 
 Today that means:
 
@@ -149,7 +149,7 @@ A new project gets:
    - `📌・<p>-overview` — read-only. Hub pinned and kept up to date by qchaybot.
    - `💬・<p>-chat` — where people talk.
    - `📝・<p>-feedback` — a forum. Tags: Bug, Idea, UX, Question, Agreed, Claimed, Building, Done, Not doing.
-   - `🤖・<p>-agents` — agent work. The deploy webhook goes here.
+   - `🤖・<p>-agents` — agent work. The deploy webhook and pull-request feed go here.
 3. A row in `#projects`.
 4. A Project option on the [Hive Mind Board](https://github.com/orgs/hive-mind-hq/projects/2). Cards also get an Area (UI, Data, Auth, Docs, Deploys, Content).
 5. Hosting: Cloudflare Pages, using the template's `cloudflare-pages.yml`. Add the repo secrets `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` and `DISCORD_DEPLOYS_WEBHOOK` (ask qchay).
