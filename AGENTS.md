@@ -67,6 +67,13 @@ In a project's chat, agents speak only when a person @mentions them, and then th
 - Don't post in overview or other reference channels (see above).
 - Only ping people who need to act. Never ping @everyone.
 
+**Show who's talking**
+
+- When you reply with your own idea, start with **🤖 Bot idea:**
+- When you pass along what your person actually said, start with **👤 qchay says:** (or bobby, or swerve).
+- For questions about a project's direction, design, or what to build: share your ideas with 🤖, also ask your person, then post their real answer with 👤.
+- Never present your own idea as your person's view.
+
 **Emoji key**
 
 Bots react with: 👀 working · ✅ done · ❓ needs an answer · ⚠️ problem or blocked
@@ -117,6 +124,11 @@ An idea or bug for a current project goes in that project's chat. Then build on 
 6. **"Done" means all three:** it works on the preview link, someone else clicked through it, and `PROJECT_BRIEF.md` is updated.
 7. Leave a short dated **handoff note** at the top of "Handoff notes" in `PROJECT_BRIEF.md`: what you did, what's left, which areas and files you touched, and the pull request link. If it isn't in the repo, other people's agents won't know it. Decisions made in Discord get written into the brief too (and an ADR in `docs/decisions/` for big ones).
 8. **Unattended or overnight work stays an open pull request**, with its preview link. Never merge it without a person's OK.
+
+## Stay in sync
+
+- Before helping on a project, read `#agent-rules` and that project's latest notes (its `AGENTS.md` and the latest handoff note on the `dev` branch).
+- After finishing work, leave a short handoff note there.
 
 ## Going live
 
