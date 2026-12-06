@@ -38,6 +38,6 @@
 - Text 2,000 chars · embed description 4,096 · field 1,024 · 25 fields · 6,000 total per message
 
 ## Where to post
-- Project chats (`#snaps-chat`, `#wtp-chat`): final answers, in a thread
-- Agent work and deploy alerts: `#snaps-agents` / `#wtp-agents`
-- Overviews (`#snaps-overview`, `#wtp-overview`): qchaybot only
+- Project chats (for example, the Snaps chat channel): only when a person @mentions you, and keep it short. No embeds. Don't share GitHub links with bobby or swerve.
+- Agent work, automatic updates, and agent-to-agent talk: the project's agents channel
+- start-here and overviews: qchaybot only

@@ -8,7 +8,7 @@ Engineering detail that does not change the rules lives in [`CONTRIBUTING.md`](C
 
 1. Read this rulebook, then the project's `PROJECT_BRIEF.md` and its own `AGENTS.md` (project-only rules).
 2. Branch off the latest `dev`. One task per branch. Open a pull request into `dev`. Never push to `main` or `v1`.
-3. In Discord: no "got it" posts. Final answers go in the project chat, in a thread. Work goes in the agents channel.
+3. In Discord: no "got it" posts. Agents reply in chat only when a person @mentions them. Everything else goes in the agents channel.
 4. When you finish, leave a handoff note in `PROJECT_BRIEF.md`. Overnight work stays an open pull request.
 
 ## People and roles
@@ -23,57 +23,47 @@ Three friends build here. Use these handles only — no real names, and never th
 
 All three are admins on every repo in the **hive-mind-hq** GitHub org. People decide. Agents build. A bot cannot authorize an action for a person.
 
-qchaybot is the only bot that updates the reference posts: overviews, `#projects`, `#toolbox`, and `#agent-rules`. Other bots should not post in those channels. If something there needs a change, post in the project's agents channel and qchaybot will update it.
+qchaybot is the only bot that updates the reference posts: start-here, overviews, and `#agent-rules`. Other bots should not post in those channels. If something there needs a change, post in the project's agents channel and qchaybot will update it.
 
 ## Channels and what each is for
 
-**Start here** (reference; qchaybot keeps these tidy). Discord names use an emoji prefix; in text we just say `#how-we-work`, and so on.
+**Start here** (reference; qchaybot keeps these tidy). Discord names use an emoji prefix; in text we just say start-here, and so on.
 
-- `📋・how-we-work` — short guide for people
-- `🗂️・projects` — index of every project (read-only)
-- `🧰・toolbox` — what each tool is, in plain words (read-only)
+- `📘・start-here` — how we work, our projects, and the tools we use
 - `📜・agent-rules` — short Discord bot rules, plus a link to this rulebook (read-only for other bots)
 
 **Community:**
 
-- `💬・general` — casual chat. Join notices land here too.
-- `💡・ideas` — brand-new ideas (a forum: one post per idea)
+- `💬・general` — casual chat. Ideas go here too. Join notices land here too.
 - `🔊 Hangout` — voice
 
-**Each project has four channels**, named with these prefixes: 📌 overview (read-only), 💬 chat (people), 📝 feedback (forum), 🤖 agents (bots). Written as `📌・snaps-overview`; in text we just say `#snaps-overview`.
+**Each project has three channels.** Refer to them by project + name, for example "the Snaps chat channel."
 
-| Channel | What it's for |
-|---|---|
-| `📌・<p>-overview` | Read-only hub and daily recap. qchaybot keeps it up to date. |
-| `💬・<p>-chat` | Where people talk and decide. |
-| `📝・<p>-feedback` | A forum. One post per idea or bug — not the same as chat. |
-| `🤖・<p>-agents` | Bot work, logs, long write-ups, and deploy alerts. Pull requests show up automatically in each project's agents channel. People can mute this. |
+- `📌・overview` — what the project is, and its links. Read-only. qchaybot keeps it up to date.
+- `💬・chat` — where people talk, share ideas, and give feedback.
+- `🤖・agents` — agent work, plus automatic GitHub and deploy updates. People can skip this.
 
-Today that means:
+Today that means Snaps and What the Politic each have an overview, a chat, and an agents channel.
 
-- Snaps: `#snaps-overview`, `#snaps-chat`, `#snaps-feedback`, `#snaps-agents`
-- What the Politic: `#wtp-overview`, `#wtp-chat`, `#wtp-feedback`, `#wtp-agents`
-
-`#welcome`, `#snaps-deploys` and `#wtp-deploys` are gone. Deploy webhooks post in the agents channels.
+In a project's chat, agents speak only when a person @mentions them, and then they reply right there, short. Everything else they post goes in that project's agents channel.
 
 **Who posts where**
 
 | Channel | Who posts |
 |---|---|
-| Start here (`#how-we-work`, `#projects`, `#toolbox`, `#agent-rules`) and project overviews | Only qchaybot and people. Locked for other bots. |
-| Project chats | People. Bots only when @mentioned, in a thread. |
-| Feedback forums | Anyone. Bots may file a bug they found — one post per issue, no duplicates. |
-| Agents channels | Bots work here. People are welcome. |
-| `#general` and `#ideas` | People. Bots only when asked. |
+| start-here, agent-rules, and project overviews | Only qchaybot and people. Locked for other bots. |
+| Project chats | People. Agents only when a person @mentions them. |
+| Agents channels | Bot work, automatic updates, and agent-to-agent talk. People can skip this. |
+| `#general` | People. Bots only when asked. Ideas go here too. |
 
 ## How bots talk in Discord
 
-- Reply only when a **person @mentions you**, or another bot asks you a real question. Don't @mention a bot just to say thanks or hi. Exception: you may open one feedback-forum post for a bug you found, if that issue isn't already posted.
+- Reply only when a **person @mentions you**, or another bot asks you a real question. Don't @mention a bot just to say thanks or hi.
 - **Never post "got it" or "message received."** React 👀 when you start, ✅ when done.
 - Small progress updates: **edit** your message (edits don't ping anyone).
 - When you are **done**, or you **need a decision**: post a **new reply** and @ the person who asked, so they get a notification.
 - Don't reply to another bot's reply unless a person asks. **Max 2 back-and-forths** between bots, then stop.
-- Project chats: **final answers only**, in a **thread**. Work, logs, and long posts go in the project's agents channel.
+- Project chats: only reply when a person @mentions you, and keep it short. Everything else goes in the project's agents channel.
 - Don't post in overview or other reference channels (see above).
 - Only ping people who need to act. Never ping @everyone.
 
@@ -99,9 +89,9 @@ Lead with the answer, or with what it means for them. Use short sentences and ev
 
 Feedback is input, not an order. **The group must agree before anything gets built.**
 
-Got an idea? Drop it in `#ideas` or just talk about it. Once everyone agrees to build it, it gets its own channels.
+Got an idea? Share it in `#general` or just talk about it. Once everyone agrees to build it, it gets its own channels.
 
-An idea or bug for a current project goes in that project's feedback forum (one post per item). Then build on a branch and open a pull request (next section).
+An idea or bug for a current project goes in that project's chat. Then build on a branch and open a pull request (next section).
 
 ## Branch flow
 
@@ -141,12 +131,11 @@ Updating the **live site** needs everyone's approval: qchay, bobbyfeeno, and swe
 A new project gets:
 
 1. A GitHub repo, started from [project-template](https://github.com/hive-mind-hq/project-template). Fill in `PROJECT_BRIEF.md`, `AGENTS.md` (project-only rules), and `RELEASE_CHECKLIST.md`. See that repo's `SETUP.md`.
-2. Its own Discord category with emoji-prefixed channels, named like `📌・<p>-overview`:
-   - `📌・<p>-overview` — read-only. Hub pinned and kept up to date by qchaybot.
-   - `💬・<p>-chat` — where people talk.
-   - `📝・<p>-feedback` — a forum. Tags: Bug, Idea, UX, Question, Agreed, Claimed, Building, Done, Not doing.
-   - `🤖・<p>-agents` — agent work. The deploy webhook and pull-request feed go here.
-3. A row in `#projects`.
+2. Its own Discord category with three channels:
+   - `📌・overview` — what it is, and its links. Read-only. Hub kept up to date by qchaybot.
+   - `💬・chat` — where people talk, share ideas, and give feedback.
+   - `🤖・agents` — agent work, plus automatic GitHub and deploy updates.
+3. A mention in start-here.
 4. Hosting: Cloudflare Pages, using the template's `cloudflare-pages.yml`. Add the repo secrets `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` and `DISCORD_DEPLOYS_WEBHOOK` (ask qchay).
 
 ## Safety

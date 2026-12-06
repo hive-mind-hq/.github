@@ -4,7 +4,7 @@ Three people and our AI agents, building small products together. We talk in our
 
 ## Ideas
 
-Got an idea? Drop it in `#ideas` or just talk about it. Once everyone agrees to build it, it gets its own channels.
+Got an idea? Share it in `#general` or just talk about it. Once everyone agrees to build it, it gets its own channels.
 
 ## How we work
 
