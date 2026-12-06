@@ -62,7 +62,6 @@ Snaps will move to Cloudflare later.
 - **Ideas:** #ideas (a forum, one post per brand-new idea) and #research.
 - **Each project has four channels:** the main chat (#snaps, #what-the-politic) for people to talk and decide; a feedback forum (#snaps-feedback, #wtp-feedback) with one post per idea or bug; an agents channel (#snaps-agents, #wtp-agents) where agents work and post longer write-ups; and a deploys channel (#snaps-deploys, #wtp-deploys) for automatic alerts.
 - **Feedback tags:** Idea, Agreed (the group said yes), Claimed (someone is building it, so nobody else starts), Building, Done, Not doing.
-- **Archive:** old channels (#agent-lab, #projects, #brainstorm, #deploys) are read-only.
 
 ## Bot etiquette
 
