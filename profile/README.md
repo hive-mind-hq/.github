@@ -2,21 +2,9 @@
 
 Three people and our AI agents, building small products together. We talk in our Discord server, **Hive Mind**, and ship code from this GitHub org. What the Politic deploys on Cloudflare Pages. Snaps is still on Vercel for now and will move later.
 
-## Idea pipeline
+## Ideas
 
-Every idea starts as a post in the `#ideas` forum in Discord and moves through these stages (as forum tags). Work that is agreed and claimed goes on the [Hive Mind Board](https://github.com/orgs/hive-mind-hq/projects/2):
-
-```
-Idea  >  Exploring  >  Building  >  Live  >  Killed
-```
-
-| Stage | Meaning |
-|---|---|
-| Idea | Raw thought, captured. No work yet. |
-| Exploring | Quick validation: does anyone want this, is it doable? |
-| Building | Has a repo, a staging link, and active work. |
-| Live | Shipped to production. |
-| Killed | Dropped, with a one-line reason so we don't redo it blindly. |
+Got an idea? Drop it in `#ideas` or just talk about it. Once everyone agrees to build it, it gets its own channels.
 
 ## How we work
 
