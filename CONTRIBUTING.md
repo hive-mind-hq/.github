@@ -80,7 +80,7 @@ Rules:
 
 ## 6. Feedback and decisions
 
-- **Feedback** goes in the project's Discord feedback forum (e.g. `#<project>-feedback`) or a GitHub issue using the Feedback template. Turn actionable feedback into a GitHub issue, then a `feat/` or `fix/` branch.
+- **Feedback** goes in the project's Discord chat, or a GitHub issue using the Feedback template. Turn actionable feedback into a GitHub issue, then a `feat/` or `fix/` branch.
 - **Decisions made in Discord** get written into the repo: update `docs/context.md` (decisions summary) and, for big choices, add an ADR in `docs/decisions/`, through a PR. If it isn't in the repo, no one else's agent knows it.
 
 ## 7. Discord deploy feed (setup later)
