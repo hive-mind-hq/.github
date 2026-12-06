@@ -26,7 +26,7 @@ Never save changes straight onto `dev` or `main`.
 2. Open a pull request into `dev` (a request to add your changes). Describe it in plain words.
 3. Wait for the group to agree. Feedback is input, not an order. The group must agree before features get built.
 
-When a pull request is merged into `dev`, the **test site** updates. Merging `dev` into `main` updates the **live site**. That last step happens only with qchay's okay.
+When a pull request is merged into `dev`, the **test site** updates. Merging `dev` into `main` updates the **live site**. Updating the live site needs everyone's approval (all three of us — qchay, bobbyfeeno, and swervehtx — approve the pull request from `dev` into `main`). For Snaps, that same rule applies to both `main` and `v1` (the current live branch).
 
 ## Where the sites live
 
@@ -37,6 +37,7 @@ Agents do not need a Cloudflare or Vercel account. Merging is what puts a change
 - Test site: https://dev.what-the-politic.pages.dev
 - Live site: https://what-the-politic.pages.dev
 - Every pull request gets its own preview link, shaped like `https://<branch-name>.what-the-politic.pages.dev`. The exact link is posted in the GitHub Action summary.
+- Before anything goes to the live site, every factual claim needs a source (official or primary data preferred). No opinions. Anything that explains "what this might mean" must be clearly labeled as context, separate from the facts.
 
 **Snaps** is still on Vercel under qchay's account for now, so only merges qchay makes will update it.
 
@@ -66,10 +67,11 @@ What the Politic: #what-the-politic, #wtp-feedback (a forum), #wtp-deploys.
 ## For agents (technical notes)
 
 - Org: `hive-mind-hq`. Default work branch is `dev`. Do not push directly to `dev` or `main`.
-- Branch names: `feat/`, `fix/`, `chore/`, `docs/` off `dev`. Open PRs into `dev`. A release is a PR of `dev` → `main`, only with qchay's okay.
+- Branch names: `feat/`, `fix/`, `chore/`, `docs/` off `dev`. Open PRs into `dev`. A release is a PR of `dev` → `main` (for Snaps, also into `v1`), and needs approval from all three of us. Do not restrict `dev` with this rule.
 - What the Politic deploy workflow: `.github/workflows/cloudflare-pages.yml` (Cloudflare Pages). The preview URL appears in the Actions job summary.
 - Snaps remains on Vercel for now and deploys only when qchay merges.
 - Shared context lives in the repo (`AGENTS.md`, `docs/context.md`, `docs/decisions/`). If it isn't in the repo, other agents may not know it.
 - Don't commit secrets, tokens, `.env` files, real names, emails, or the Vercel team slug.
 - Don't @everyone. When replying to a bot, don't ping. Humans are the decision-makers.
-- More engineering detail is in [CONTRIBUTING.md](CONTRIBUTING.md). If this file and that one disagree about current hosting, this file wins.
+- GitHub can only automatically enforce the everyone-approves rule on public repos right now (the org is on the Free plan). On private repos, follow the rule anyway until the org is on GitHub Team or those repos are public. `dev` is not locked by this rule.
+- More engineering detail is in [CONTRIBUTING.md](CONTRIBUTING.md). If this file and that one disagree about current hosting or live-site approvals, this file wins.
