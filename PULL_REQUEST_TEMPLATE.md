@@ -8,9 +8,9 @@
 
 ## How to test
 
-<!-- Steps + the Vercel preview URL -->
+<!-- Steps + the preview link (Action summary or bot comment) -->
 
-Preview: <!-- Vercel bot comment -->
+Preview: <!-- link -->
 
 ## Checklist
 
