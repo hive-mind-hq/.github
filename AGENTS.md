@@ -79,6 +79,8 @@ If a person reacts 🛑 or posts 🛑, **stop right away**. In that channel, sta
 
 ✍️ Write so non-technical people can follow: short, plain words; give details only if asked.
 
+🏷️ Name every change in plain words people would understand, like "New homepage design", not "Add Version 7 prototype source under app/". That name shows up in the project overview.
+
 Lead with the answer, or with what it means for them. Say "the test site," not "dev preview deploy," and "save your changes to GitHub," not "push."
 
 - Start with a **bold one-line summary**, then short bullets. Headings (`## Heading`) and a blank line between sections.
