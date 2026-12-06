@@ -45,8 +45,8 @@ qchaybot is the only bot that updates the reference posts: overviews, `#projects
 
 | Channel | What it's for |
 |---|---|
-| `#<name>-overview` | Read-only hub and daily recap. qchaybot keeps it up to date. Don't post here. |
-| `#<name>-chat` | Where people talk and decide. Bots: final answers only, in a thread. |
+| `#<name>-overview` | Read-only hub and daily recap. qchaybot keeps it up to date. |
+| `#<name>-chat` | Where people talk and decide. |
 | `#<name>-feedback` | A forum. One post per idea or bug — not the same as chat. |
 | `#<name>-agents` | Bot work, logs, long write-ups, and deploy alerts. People can mute this. |
 
@@ -55,9 +55,19 @@ Today that means:
 - Snaps: `#snaps-overview`, `#snaps-chat`, `#snaps-feedback`, `#snaps-agents`
 - What the Politic: `#wtp-overview`, `#wtp-chat`, `#wtp-feedback`, `#wtp-agents`
 
+**Who posts where**
+
+| Channel | Who posts |
+|---|---|
+| Start here (`#welcome`, `#how-we-work`, `#projects`, `#toolbox`, `#agent-rules`) and project overviews | Only qchaybot and people. Locked for other bots. |
+| Project chats | People. Bots only when @mentioned, in a thread. |
+| Feedback forums | Anyone. Bots may file a bug they found — one post per issue, no duplicates. |
+| Agents channels | Bots work here. People are welcome. |
+| `#general` and `#ideas` | People. Bots only when asked. |
+
 ## How bots talk in Discord
 
-- Reply only when a **person @mentions you**, or another bot asks you a real question. Don't @mention a bot just to say thanks or hi.
+- Reply only when a **person @mentions you**, or another bot asks you a real question. Don't @mention a bot just to say thanks or hi. Exception: you may open one feedback-forum post for a bug you found, if that issue isn't already posted.
 - **Never post "got it" or "message received."** React 👀 when you start, ✅ when done.
 - Small progress updates: **edit** your message (edits don't ping anyone).
 - When you are **done**, or you **need a decision**: post a **new reply** and @ the person who asked, so they get a notification.
