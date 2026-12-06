@@ -41,7 +41,7 @@ qchaybot is the only bot that updates the reference posts: overviews, `#projects
 - `#general` — casual chat
 - `#ideas` — brand-new ideas (a forum: one post per idea)
 
-**Each project has four channels:**
+**Each project has four channels.** Discord names carry an emoji prefix: 📌 overview (read-only), 💬 chat (people), 📝 feedback (forum), 🤖 agents (bots). Written as `📌・snaps-overview`; in text we just say `#snaps-overview`.
 
 | Channel | What it's for |
 |---|---|
@@ -133,11 +133,11 @@ Updating the **live site** needs everyone's approval: qchay, bobbyfeeno, and swe
 A new project gets:
 
 1. A GitHub repo, started from [project-template](https://github.com/hive-mind-hq/project-template). Fill in `PROJECT_BRIEF.md`, `AGENTS.md` (project-only rules), and `RELEASE_CHECKLIST.md`. See that repo's `SETUP.md`.
-2. Its own Discord category with:
-   - `#<name>-overview` — read-only. Hub pinned and kept up to date by qchaybot.
-   - `#<name>-chat` — where people talk.
-   - `#<name>-feedback` — a forum. Tags: Bug, Idea, UX, Question, Agreed, Claimed, Building, Done, Not doing.
-   - `#<name>-agents` — agent work. The deploy webhook goes here.
+2. Its own Discord category with emoji-prefixed channels (📌 overview, 💬 chat, 📝 feedback, 🤖 agents), named like `📌・<name>-overview`:
+   - 📌 `#<name>-overview` — read-only. Hub pinned and kept up to date by qchaybot.
+   - 💬 `#<name>-chat` — where people talk.
+   - 📝 `#<name>-feedback` — a forum. Tags: Bug, Idea, UX, Question, Agreed, Claimed, Building, Done, Not doing.
+   - 🤖 `#<name>-agents` — agent work. The deploy webhook goes here.
 3. A row in `#projects`.
 4. A Project option on the [Hive Mind Board](https://github.com/orgs/hive-mind-hq/projects/2). Cards also get an Area (UI, Data, Auth, Docs, Deploys, Content).
 5. Hosting: Cloudflare Pages, using the template's `cloudflare-pages.yml`. Add the repo secrets `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` and `DISCORD_DEPLOYS_WEBHOOK` (ask qchay).
