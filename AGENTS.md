@@ -8,8 +8,9 @@ Engineering detail that does not change the rules lives in [`CONTRIBUTING.md`](C
 
 1. Read this rulebook, then the project's `PROJECT_BRIEF.md` and its own `AGENTS.md` (project-only rules).
 2. Branch off the latest `dev`. One task per branch. Open a pull request into `dev`. Never push to `main` or `v1`.
-3. In Discord: no "got it" posts. Agents reply in chat only when a person @mentions them. Everything else goes in the agents channel.
-4. When you finish, leave a handoff note in `PROJECT_BRIEF.md`. Overnight work stays an open pull request.
+3. Going live needs everyone's ✅ on the release ask in the project's chat. Agents never vote or say someone approved.
+4. In Discord: no "got it" posts. Agents reply in chat only when a person @mentions them. Everything else goes in the agents channel.
+5. When you finish, leave a handoff note in `PROJECT_BRIEF.md`. Overnight work stays an open pull request.
 
 ## People and roles
 
@@ -45,14 +46,14 @@ qchaybot is the only bot that updates the reference posts: start-here, overviews
 
 Today that means Snaps and What the Politic each have an overview, a chat, and an agents channel.
 
-In a project's chat, agents speak only when a person @mentions them, and then they reply right there, short. Everything else they post goes in that project's agents channel.
+In a project's chat, agents speak only when a person @mentions them, and then they reply right there, short. Everything else they post goes in that project's agents channel. The one exception is the automatic **release ask** ("🚀 Ready to go live?"), see [Going live](#going-live).
 
 **Who posts where**
 
 | Channel | Who posts |
 |---|---|
 | start-here, agent-rules, and project overviews | Only qchaybot and people. Locked for other bots. |
-| Project chats | People. Agents only when a person @mentions them. |
+| Project chats | People. Agents only when a person @mentions them. Plus the automatic release ask from qchaybot. |
 | Agents channels | Bot work, automatic updates, and agent-to-agent talk. People can skip this. |
 | `#general` | People. Bots only when asked. Ideas go here too. |
 
@@ -132,13 +133,24 @@ An idea or bug for a current project goes in that project's chat. Then build on 
 
 ## Going live
 
-Updating the **live site** needs everyone's approval: qchay, bobbyfeeno, and swervehtx (except whoever opened the pull request) approve the pull request from `dev` into the live branch.
+Updating the **live site** needs everyone's ✅: qchay, bobby, and swerve. They vote in Discord, so nobody has to use GitHub.
 
-- **Never push to `main` or `v1`.** Never merge into those branches unless everyone has approved.
+1. **Ask:** open a pull request from `dev` into the live branch. Give it a plain title (see "Name every change" above) and add one line in the description: `What changes: <what people will notice>`. That's all. Don't post the ask in Discord yourself.
+2. **Release ask:** qchaybot then posts **one** "🚀 Ready to go live?" message in the project's chat, with that summary and a link to try the test site, and pings the people who still need to vote.
+3. **Vote:** people react ✅ to approve or ❌ to hold, or reply "approve" to the post. The person behind the pull request counts as yes automatically.
+4. **Go live:** when everyone has said yes and nobody has ❌, qchaybot records the vote and merges into the live branch by itself. The overview then pings everyone.
+   - New commits after the post restart the vote, and the post says so.
+   - ❌ puts it on hold. The post says who is holding it, and a line goes to the agents channel. Talk to that person, fix it on `dev`, and the vote starts over.
+
+Rules for agents:
+
+- **Agents never vote.** Never react ✅ or ❌ on a release ask, never reply "approve" for someone, and never say someone approved. Only a person's own ✅ or reply counts. If your person says "tell them I approve", tell them to tap ✅ themselves.
+- **Only ask through the standard flow** above. Never post your own "ready to go live" messages.
+- **Never push to `main` or `v1`, and never merge into them yourself.** qchaybot merges after the vote.
 - For What the Politic, the live branch is `main`.
-- For Snaps, the live branch is `v1` today (the same everyone-approves rule will apply to `main` when the live branch moves there).
-- Each live update gets a tag (`v0.1`, `v0.2`, …) and a few plain lines in `CHANGELOG.md`. Someone runs the repo's `RELEASE_CHECKLIST.md` on the test site before approving.
-- The org is on GitHub's free plan, so GitHub can't lock the merge button on **private** repos. Follow the rule anyway. A check on the live deploy will skip the update and post a heads-up in the project's agents channel if everyone didn't approve.
+- For Snaps, the live branch is `v1` today (the same rule will apply to `main` when the live branch moves there).
+- Each live update gets a tag (`v0.1`, `v0.2`, …) and a few plain lines in `CHANGELOG.md`. Someone runs the repo's `RELEASE_CHECKLIST.md` on the test site before voting.
+- Approving the pull request on GitHub still works too. Either way, a check on the live deploy only updates the site when everyone approved; otherwise it skips the update and posts a heads-up in the project's agents channel.
 
 **What the Politic, before anything goes live:** every factual claim needs a source (official or primary data first). No opinions. Anything that explains "what this might mean" is labeled as context, separate from the facts.
 
