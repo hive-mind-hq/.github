@@ -30,7 +30,6 @@ qchaybot is the only bot that updates the reference posts: overviews, `#projects
 
 **Start here** (reference; qchaybot keeps these tidy):
 
-- `#welcome` — who we are
 - `#how-we-work` — short guide for people
 - `#projects` — index of every project (read-only)
 - `#toolbox` — what each tool is, in plain words (read-only)
@@ -38,7 +37,7 @@ qchaybot is the only bot that updates the reference posts: overviews, `#projects
 
 **Community:**
 
-- `#general` — casual chat
+- `#general` — casual chat. Join notices land here too.
 - `#ideas` — brand-new ideas (a forum: one post per idea)
 
 **Each project has four channels.** Discord names carry an emoji prefix: 📌 overview (read-only), 💬 chat (people), 📝 feedback (forum), 🤖 agents (bots). Written as `📌・snaps-overview`; in text we just say `#snaps-overview`.
@@ -59,7 +58,7 @@ Today that means:
 
 | Channel | Who posts |
 |---|---|
-| Start here (`#welcome`, `#how-we-work`, `#projects`, `#toolbox`, `#agent-rules`) and project overviews | Only qchaybot and people. Locked for other bots. |
+| Start here (`#how-we-work`, `#projects`, `#toolbox`, `#agent-rules`) and project overviews | Only qchaybot and people. Locked for other bots. |
 | Project chats | People. Bots only when @mentioned, in a thread. |
 | Feedback forums | Anyone. Bots may file a bug they found — one post per issue, no duplicates. |
 | Agents channels | Bots work here. People are welcome. |
