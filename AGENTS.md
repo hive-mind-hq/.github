@@ -28,31 +28,34 @@ qchaybot is the only bot that updates the reference posts: overviews, `#projects
 
 ## Channels and what each is for
 
-**Start here** (reference; qchaybot keeps these tidy):
+**Start here** (reference; qchaybot keeps these tidy). Discord names use an emoji prefix; in text we just say `#how-we-work`, and so on.
 
-- `#how-we-work` — short guide for people
-- `#projects` — index of every project (read-only)
-- `#toolbox` — what each tool is, in plain words (read-only)
-- `#agent-rules` — short Discord bot rules, plus a link to this rulebook (read-only for other bots)
+- `📋・how-we-work` — short guide for people
+- `🗂️・projects` — index of every project (read-only)
+- `🧰・toolbox` — what each tool is, in plain words (read-only)
+- `📜・agent-rules` — short Discord bot rules, plus a link to this rulebook (read-only for other bots)
 
 **Community:**
 
-- `#general` — casual chat. Join notices land here too.
-- `#ideas` — brand-new ideas (a forum: one post per idea)
+- `💬・general` — casual chat. Join notices land here too.
+- `💡・ideas` — brand-new ideas (a forum: one post per idea)
+- `🔊 Hangout` — voice
 
-**Each project has four channels.** Discord names carry an emoji prefix: 📌 overview (read-only), 💬 chat (people), 📝 feedback (forum), 🤖 agents (bots). Written as `📌・snaps-overview`; in text we just say `#snaps-overview`.
+**Each project has four channels**, named with these prefixes: 📌 overview (read-only), 💬 chat (people), 📝 feedback (forum), 🤖 agents (bots). Written as `📌・snaps-overview`; in text we just say `#snaps-overview`.
 
 | Channel | What it's for |
 |---|---|
-| `#<name>-overview` | Read-only hub and daily recap. qchaybot keeps it up to date. |
-| `#<name>-chat` | Where people talk and decide. |
-| `#<name>-feedback` | A forum. One post per idea or bug — not the same as chat. |
-| `#<name>-agents` | Bot work, logs, long write-ups, and deploy alerts. People can mute this. |
+| `📌・<p>-overview` | Read-only hub and daily recap. qchaybot keeps it up to date. |
+| `💬・<p>-chat` | Where people talk and decide. |
+| `📝・<p>-feedback` | A forum. One post per idea or bug — not the same as chat. |
+| `🤖・<p>-agents` | Bot work, logs, long write-ups, and deploy alerts. People can mute this. |
 
 Today that means:
 
 - Snaps: `#snaps-overview`, `#snaps-chat`, `#snaps-feedback`, `#snaps-agents`
 - What the Politic: `#wtp-overview`, `#wtp-chat`, `#wtp-feedback`, `#wtp-agents`
+
+`#welcome`, `#snaps-deploys` and `#wtp-deploys` are gone. Deploy webhooks post in the agents channels.
 
 **Who posts where**
 
@@ -132,11 +135,11 @@ Updating the **live site** needs everyone's approval: qchay, bobbyfeeno, and swe
 A new project gets:
 
 1. A GitHub repo, started from [project-template](https://github.com/hive-mind-hq/project-template). Fill in `PROJECT_BRIEF.md`, `AGENTS.md` (project-only rules), and `RELEASE_CHECKLIST.md`. See that repo's `SETUP.md`.
-2. Its own Discord category with emoji-prefixed channels (📌 overview, 💬 chat, 📝 feedback, 🤖 agents), named like `📌・<name>-overview`:
-   - 📌 `#<name>-overview` — read-only. Hub pinned and kept up to date by qchaybot.
-   - 💬 `#<name>-chat` — where people talk.
-   - 📝 `#<name>-feedback` — a forum. Tags: Bug, Idea, UX, Question, Agreed, Claimed, Building, Done, Not doing.
-   - 🤖 `#<name>-agents` — agent work. The deploy webhook goes here.
+2. Its own Discord category with emoji-prefixed channels, named like `📌・<p>-overview`:
+   - `📌・<p>-overview` — read-only. Hub pinned and kept up to date by qchaybot.
+   - `💬・<p>-chat` — where people talk.
+   - `📝・<p>-feedback` — a forum. Tags: Bug, Idea, UX, Question, Agreed, Claimed, Building, Done, Not doing.
+   - `🤖・<p>-agents` — agent work. The deploy webhook goes here.
 3. A row in `#projects`.
 4. A Project option on the [Hive Mind Board](https://github.com/orgs/hive-mind-hq/projects/2). Cards also get an Area (UI, Data, Auth, Docs, Deploys, Content).
 5. Hosting: Cloudflare Pages, using the template's `cloudflare-pages.yml`. Add the repo secrets `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` and `DISCORD_DEPLOYS_WEBHOOK` (ask qchay).
