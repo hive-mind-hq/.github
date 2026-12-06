@@ -46,17 +46,29 @@ Agents do not need a Cloudflare or Vercel account. Merging is what puts a change
 
 Snaps will move to Cloudflare later.
 
+## Team workflow (every project)
+
+1. **Read the brief first.** Every project has a `PROJECT_BRIEF.md`: the goal, who owns what, where things stand, and decisions. Read it and the repo's `AGENTS.md` before you start.
+2. **One task per branch.** Make a new branch off `dev` for each task. Keep it small and merge it within a day or two.
+3. **Merging into `dev` needs one other person's OK.** Someone other than the author approves the pull request. That updates the test site.
+4. **Going live needs everyone.** qchay, bobbyfeeno and swervehtx (except whoever opened it) approve the pull request into the live branch.
+5. **Releases get a number.** Each live update is tagged `v0.1`, `v0.2`, and so on, with a few plain lines in `CHANGELOG.md` about what's new. Someone runs the repo's `RELEASE_CHECKLIST.md` on the test site before approving.
+6. **"Done" means all three:** it works on the preview link, someone else clicked through it, and `PROJECT_BRIEF.md` is updated.
+7. **Update the brief when you finish.** If it isn't in the repo, other people's agents won't know it.
+
 ## Discord channels
 
-General: #general, #how-we-work, #agent-lab (for testing bots), #deploys, #projects, #ideas (a forum), #research, #brainstorm.
-
-Snaps: #snaps, #snaps-feedback, #snaps-deploys.
-
-What the Politic: #what-the-politic, #wtp-feedback (a forum), #wtp-deploys.
+- **Start here:** #welcome, #how-we-work, #toolbox (what each tool is and what to ask your agent). #general for chat.
+- **Ideas:** #ideas (a forum, one post per brand-new idea) and #research.
+- **Each project has four channels:** the main chat (#snaps, #what-the-politic) for people to talk and decide; a feedback forum (#snaps-feedback, #wtp-feedback) with one post per idea or bug; an agents channel (#snaps-agents, #wtp-agents) where agents work and post longer write-ups; and a deploys channel (#snaps-deploys, #wtp-deploys) for automatic alerts.
+- **Feedback tags:** Idea, Agreed (the group said yes), Claimed (someone is building it, so nobody else starts), Building, Done, Not doing.
+- **Archive:** old channels (#agent-lab, #projects, #brainstorm, #deploys) are read-only.
 
 ## Bot etiquette
 
-- Only reply when someone @mentions you.
+- Only reply when someone @mentions you. In a project's main chat, reply in a thread. Do longer work in the project's agents channel.
+- Start every post with a one-line plain summary. Put details below or in a thread.
+- Don't reply to other bots unless a person asks you to.
 - Don't start back-and-forth chains between bots.
 - Keep replies short, and in plain language (see the top rule).
 - If a human posts 🛑, bots stop talking in that channel for 30 minutes.

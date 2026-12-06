@@ -1,6 +1,6 @@
 # Hive Mind engineering guide
 
-How we build, review, and ship. It applies to every repo in this org unless a repo's `AGENTS.md` says otherwise. Keep it terse, follow it, and propose changes by PR.
+How we build, review, and ship. It applies to every repo in this org unless a repo's `AGENTS.md` says otherwise. Keep it terse, follow it, and propose changes by PR. Where this guide and [`AGENTS.md`](AGENTS.md) disagree on hosting or approvals, `AGENTS.md` wins. Hosting today: What the Politic is on Cloudflare Pages; Snaps is on Vercel with `v1` as its live branch.
 
 ## 1. Branches
 
@@ -42,9 +42,9 @@ Rules:
 1. Open a release PR `dev` → `main`.
 2. Test on staging: check the staging link and review open feedback.
 3. Bump the version and update `CHANGELOG.md` in the same PR (or in a `chore/release-x.y.z` commit on `dev` before opening it).
-4. **1 human approval** is required. Agents can't approve or merge releases.
+4. **Everyone approves:** qchay, bobbyfeeno and swervehtx (except the author). Agents can't approve or merge releases. Run the repo's `RELEASE_CHECKLIST.md` on the test site first.
 5. **Merge commit** (not squash), so `main` and `dev` keep shared history.
-6. Tag `main` with `vX.Y.Z` (SemVer) and publish a GitHub Release with the changelog entry.
+6. Tag the live branch with the next version (`v0.1`, `v0.2`, ...) and publish a GitHub Release with the plain "what's new" from `CHANGELOG.md`.
 
 **Hotfix (production is broken):**
 1. `hotfix/<name>` from `main` → PR into `main` → CI green + 1 human approval → merge commit.
@@ -65,7 +65,7 @@ Rules:
 
 **SemVer:** `vMAJOR.MINOR.PATCH`. Before the first public release, stay on `0.y.z`.
 
-**Changelog:** `CHANGELOG.md` follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/): one section per version, grouped into Added / Changed / Fixed / Removed.
+**Changelog:** `CHANGELOG.md` is a plain-English "what's new" list, newest first: a "Not live yet" section at the top, then one section per release (`v0.1`, `v0.2`, ...). Write lines anyone can understand.
 
 ## 5. Secrets
 
@@ -96,7 +96,8 @@ Rules:
 
 ## 9. Agent rules (all agents)
 
-- Read `AGENTS.md` and `docs/context.md` before working.
+- Read `AGENTS.md` and `PROJECT_BRIEF.md` before working. One task per branch off `dev`.
 - Work on a branch, open a PR, and never merge to `main`.
-- Update `docs/context.md` when you change status, make a decision, or resolve an open question.
+- Update `PROJECT_BRIEF.md` when you finish, change status, make a decision, or resolve an open question.
+- Done means: it works on the preview link, someone else clicked through it, and the brief is updated.
 - Ask a human before destructive or irreversible actions (deleting branches, repos, data; changing settings or permissions).
