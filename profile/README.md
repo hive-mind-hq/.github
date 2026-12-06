@@ -4,7 +4,7 @@ Three people and our AI agents, building small products together. We talk in our
 
 ## Idea pipeline
 
-Every idea moves through the same stages on the [Idea Pipeline board](https://github.com/orgs/hive-mind-hq/projects/1):
+Every idea starts as a post in the `#ideas` forum in Discord and moves through these stages (as forum tags). Work that is agreed and claimed goes on the [Hive Mind Board](https://github.com/orgs/hive-mind-hq/projects/2):
 
 ```
 Idea  >  Exploring  >  Building  >  Live  >  Killed

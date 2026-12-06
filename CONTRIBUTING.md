@@ -1,6 +1,6 @@
 # Hive Mind engineering guide
 
-How we build, review, and ship. It applies to every repo in this org unless a repo's `AGENTS.md` says otherwise. Keep it terse, follow it, and propose changes by PR. Where this guide and [`AGENTS.md`](AGENTS.md) disagree on hosting or approvals, `AGENTS.md` wins. Hosting today: What the Politic is on Cloudflare Pages; Snaps is on Vercel with `v1` as its live branch.
+How we build, review, and ship. It applies to every repo in this org unless a repo's `AGENTS.md` says otherwise. Keep it terse, follow it, and propose changes by PR. Where this guide and [`AGENTS.md`](AGENTS.md) disagree on hosting or approvals, `AGENTS.md` wins. Hosting today: What the Politic and new projects use Cloudflare Pages; Snaps is still on Vercel with `v1` as its live branch (it will move to Cloudflare later).
 
 ## 1. Branches
 
@@ -12,23 +12,28 @@ feat/x  fix/x  chore/x ──PR──> dev ──release PR──> main
 
 | Branch | Role | Deploys to |
 |---|---|---|
-| `main` | Production. Always the live, final build. Protected. | Vercel Production |
-| `dev` | Developer/staging build. Integration branch. Protected. | Vercel Preview, pinned to a stable staging alias |
-| `feat/<name>`, `fix/<name>`, `chore/<name>` | Short-lived work branches, cut from `dev`. Deleted after merge. | Vercel Preview (per-PR URL) |
-| `hotfix/<name>` | Urgent production fix, cut from `main`. | Vercel Preview |
+| `main` | Production. Always the live, final build. Protected. | Live site (Snaps: `v1`) |
+| `dev` | Developer/staging build. Integration branch. Protected. | Test site, on a stable address |
+| `feat/<name>`, `fix/<name>`, `chore/<name>` | Short-lived work branches, cut from `dev`. Deleted after merge. | Preview link (one per PR) |
+| `hotfix/<name>` | Urgent production fix, cut from `main`. | Preview link |
 
 Rules:
 - No direct pushes to `main` or `dev`. Everything goes through a PR.
 - Keep feature branches small and short-lived (days, not weeks). Rebase or merge `dev` in often.
 - Branch names: lowercase, hyphens, optional issue number: `feat/12-share-button`.
 
-## 2. Vercel
+## 2. Hosting
 
-- `main` → **Production** (the custom/live domain).
-- `dev` → **Preview**, with a **stable staging alias** (e.g. `<project>-staging.vercel.app`) so testers always use one link.
-- Every PR → its own **Preview URL**. Vercel comments it on the PR; use it to review and gather feedback.
-- Connect the Vercel project to the GitHub repo so previews and deploys are automatic.
-- Environment variables: set separately per environment (Production / Preview / Development) in Vercel settings.
+**Cloudflare Pages** (What the Politic and new projects; the template's `cloudflare-pages.yml` does this):
+- `dev` → **test site** at `https://dev.<project>.pages.dev`, a stable address so testers always use one link.
+- `main` → **live site** at `https://<project>.pages.dev`. The live deploy runs `.github/scripts/prod-approval-gate.py` first and skips unless everyone approved.
+- Every PR → its own **preview link**, shown in the GitHub Action summary.
+- Needs the repo secrets `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` and `DISCORD_DEPLOYS_WEBHOOK` (names only here; values live in GitHub settings).
+
+**Vercel** (Snaps only, for now):
+- `dev` → preview with the stable alias `snaps-app-dev.vercel.app`. `v1` → live (`snaps-app-mu.vercel.app`).
+- Deploys run from GitHub Actions (`vercel-deploy.yml`) using the repo secrets `VERCEL_TOKEN`, `VERCEL_ORG_ID` and `VERCEL_PROJECT_ID`. Env vars (Supabase URL and key) live in the Vercel project settings.
+- Every PR gets a preview link posted as a comment.
 
 ## 3. Pull requests
 
@@ -69,7 +74,7 @@ Rules:
 
 ## 5. Secrets
 
-- Secrets live **only** in Vercel and GitHub settings (env vars / Actions secrets). Never in code, commits, issues, PRs, or Discord.
+- Secrets live **only** in GitHub settings and the host's settings (Cloudflare or Vercel): env vars and Actions secrets. Never in code, commits, issues, PRs, or Discord.
 - `.env.example` lists variable **names** with empty or dummy values. Real `.env*` files are gitignored.
 - If a secret leaks: rotate it first, then clean up history.
 
@@ -82,7 +87,7 @@ Rules:
 
 - Create a Discord webhook in the project's agents channel, then add `/github` to the end of its URL.
 - Add that URL as a GitHub webhook (repo or org level) with content type `application/json`, for push, pull request, issues, release, deployment, and deployment status events.
-- Discord formats the events into posts automatically. Vercel preview/production links arrive through the GitHub deployment events once Vercel is connected to the repo.
+- Discord formats the events into posts automatically. Preview and live links arrive through the GitHub deployment events once the host is connected to the repo.
 
 ## 8. Branch protection / rulesets (recommended)
 

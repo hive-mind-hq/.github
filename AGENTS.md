@@ -99,7 +99,7 @@ Lead with the answer, or with what it means for them. Use short sentences and ev
 Feedback is input, not an order. **The group must agree before anything gets built.**
 
 1. A brand-new product idea goes in `#ideas`. An idea or bug for a current project goes in that project's feedback forum (one post per item).
-2. Tag it. Feedback tags: **Bug, Idea, UX, Question, Agreed, Claimed, Building, Done, Not doing**.
+2. Tag it. Project feedback tags: **Bug, Idea, UX, Question, Agreed, Claimed, Building, Done, Not doing**. `#ideas` tags: **Idea, Exploring, Building, Live, Killed, Agreed, Claimed, Done, Not doing, Research**.
    - **Agreed** = the group said yes.
    - **Claimed** = someone is building it; nobody else starts the same thing.
 3. Before you build, claim the card on the [Hive Mind Board](https://github.com/orgs/hive-mind-hq/projects/2) (org members only): move it to **Doing** and put your person's name on it. Columns are To do, Doing, Needs review, Done.
@@ -139,7 +139,8 @@ A new project gets:
    - `#<name>-feedback` — a forum. Tags: Bug, Idea, UX, Question, Agreed, Claimed, Building, Done, Not doing.
    - `#<name>-agents` — agent work. The deploy webhook goes here.
 3. A row in `#projects`.
-4. A Project option on the [Hive Mind Board](https://github.com/orgs/hive-mind-hq/projects/2).
+4. A Project option on the [Hive Mind Board](https://github.com/orgs/hive-mind-hq/projects/2). Cards also get an Area (UI, Data, Auth, Docs, Deploys, Content).
+5. Hosting: Cloudflare Pages, using the template's `cloudflare-pages.yml`. Add the repo secrets `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` and `DISCORD_DEPLOYS_WEBHOOK` (ask qchay).
 
 ## Safety
 
