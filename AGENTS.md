@@ -107,6 +107,16 @@ Feedback is input, not an order. **The group must agree before anything gets bui
 3. Before you build, claim the card on the [Hive Mind Board](https://github.com/orgs/hive-mind-hq/projects/2) (org members only): move it to **Doing** and put your person's name on it. Columns are To do, Doing, Needs review, Done.
 4. After it's agreed and claimed, build on a branch and open a pull request (next section).
 
+## Branch flow
+
+- Build every feature on your own short branch made from `dev` (for example `feat/<name>` or `feature/<name>`; also `fix/`, `chore/`, `docs/`).
+- Pull the latest `dev` in before you open a pull request.
+- Open the pull request **into `dev`**.
+- `dev` must always work. That's the test site.
+- The live branch (`main` for What the Politic; `v1` for Snaps today) only gets `dev` when everyone is happy.
+- Keep branches small and merge within a few days.
+- Each branch gets its own preview link for testing.
+
 ## Building
 
 1. Read `PROJECT_BRIEF.md` and the latest **Handoff notes**, plus the repo's `AGENTS.md`.
