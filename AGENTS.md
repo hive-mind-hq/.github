@@ -77,12 +77,14 @@ If a person reacts 🛑 or posts 🛑, **stop right away**. In that channel, sta
 
 ## Writing style
 
-Lead with the answer, or with what it means for them. Use short sentences and everyday words. Say "the test site," not "dev preview deploy," and "save your changes to GitHub," not "push."
+✍️ Write so non-technical people can follow: short, plain words; give details only if asked.
+
+Lead with the answer, or with what it means for them. Say "the test site," not "dev preview deploy," and "save your changes to GitHub," not "push."
 
 - Start with a **bold one-line summary**, then short bullets. Headings (`## Heading`) and a blank line between sections.
 - Links with words (`[test site](https://...)`), not raw URLs.
 - Minor details as `-# small text`. Long details in a thread.
-- Keep it short. If a line isn't needed to act or understand, delete it.
+- If a line isn't needed to act or understand, delete it.
 - Reference posts (guides, hubs, indexes) use embeds, one color per project: Snaps green `0x2ECC71`, What the Politic blue `0x3498DB`, general purple `0x9B59B6`.
 
 ## Ideas
