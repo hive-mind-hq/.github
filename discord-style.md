@@ -36,3 +36,8 @@
 
 ## Limits
 - Text 2,000 chars · embed description 4,096 · field 1,024 · 25 fields · 6,000 total per message
+
+## Where to post
+- Project chats (`#snaps-chat`, `#wtp-chat`): final answers, in a thread
+- Agent work and deploy alerts: `#snaps-agents` / `#wtp-agents`
+- Overviews (`#snaps-overview`, `#wtp-overview`): qchaybot only

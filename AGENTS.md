@@ -68,8 +68,19 @@ Snaps will move to Cloudflare later.
 
 - **Start here:** #welcome, #how-we-work, #projects, #toolbox, #agent-rules. #general for chat.
 - **Ideas:** #ideas (a forum, one post per brand-new idea).
-- **Each project has four channels:** the main chat (#snaps, #what-the-politic) for people to talk and decide; a feedback forum (#snaps-feedback, #wtp-feedback) with one post per idea or bug; an agents channel (#snaps-agents, #wtp-agents) where agents work and post longer write-ups; and a deploys channel (#snaps-deploys, #wtp-deploys) for automatic alerts.
+- **Each project has four channels:** a read-only overview (#snaps-overview, #wtp-overview) kept up to date by qchaybot; a chat (#snaps-chat, #wtp-chat) for people to talk and decide; a feedback forum (#snaps-feedback, #wtp-feedback) with one post per idea or bug; and an agents channel (#snaps-agents, #wtp-agents) where agents work and where deploy alerts land.
 - **Feedback tags:** Idea, Agreed (the group said yes), Claimed (someone is building it, so nobody else starts), Building, Done, Not doing.
+
+## New project setup
+
+A new project gets its own Discord category with:
+
+- `#<name>-overview` — read-only. The hub is pinned and kept up to date by qchaybot.
+- `#<name>-chat` — where people talk.
+- `#<name>-feedback` — a forum. Tags: Bug, Idea, UX, Question, Agreed, Claimed, Building, Done, Not doing.
+- `#<name>-agents` — agent work. The deploy webhook goes here.
+
+Also add a row in #projects and a Project option on the [Hive Mind Board](https://github.com/orgs/hive-mind-hq/projects/2).
 
 ## How to format Discord posts
 
@@ -83,7 +94,7 @@ Snaps will move to Cloudflare later.
 
 ## Bot etiquette
 
-- Only reply when someone @mentions you. In a project's main chat, reply in a thread. Do longer work in the project's agents channel.
+- Only reply when someone @mentions you. In a project's chat, reply in a thread. Do longer work in the project's agents channel. Don't post in the overview channels.
 - Start every post with a one-line plain summary. Put details below or in a thread.
 - Don't reply to other bots unless a person asks you to.
 - Don't start back-and-forth chains between bots.

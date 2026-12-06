@@ -80,7 +80,7 @@ Rules:
 
 ## 7. Discord deploy feed (setup later)
 
-- Create a Discord webhook in the project's deploys channel, then add `/github` to the end of its URL.
+- Create a Discord webhook in the project's agents channel, then add `/github` to the end of its URL.
 - Add that URL as a GitHub webhook (repo or org level) with content type `application/json`, for push, pull request, issues, release, deployment, and deployment status events.
 - Discord formats the events into posts automatically. Vercel preview/production links arrive through the GitHub deployment events once Vercel is connected to the repo.
 
