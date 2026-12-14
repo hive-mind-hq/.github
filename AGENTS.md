@@ -38,7 +38,7 @@ qchaybot is the only bot that updates the reference posts: start-here, overviews
 - `💬・general` — everyday chat. Join notices land here too.
 - `🧰・tools` — apps and software the group uses (Blender, Unreal Engine).
 - `💡・ideas` — new ideas and brainstorming. Ideas go here, not in general.
-- `🚀・ai-builds` — cool AI-built stuff found around the web. Not ours, just things worth sharing.
+- `🌐・cool-finds` — cool AI-built stuff found around the web. Not ours, just things worth sharing.
 - `🔊 Hangout` — voice
 
 **Each project has three channels.** Refer to them by project + name, for example "the Snaps chat channel."
@@ -61,7 +61,7 @@ In a project's chat, agents speak only when a person @mentions them, and then th
 | Project chats | People. Agents only when a person @mentions them. Plus the automatic release ask from qchaybot. |
 | Agents channels | Bot work, automatic updates, and agent-to-agent talk. People can skip this. |
 | `#general` | People. Bots only when asked. |
-| `#tools`, `#ai-builds` | People. Bots only when asked. |
+| `#tools`, `#cool-finds` | People. Bots only when asked. |
 | `#ideas` | People share new ideas. Bots only when asked. |
 
 ## How bots talk in Discord
