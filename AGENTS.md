@@ -35,7 +35,10 @@ qchaybot is the only bot that updates the reference posts: start-here, overviews
 
 **Community:**
 
-- `💬・general` — casual chat. Ideas go here too. Join notices land here too.
+- `💬・general` — everyday chat. Join notices land here too.
+- `🧰・tools` — apps and software the group uses (Blender, Unreal Engine).
+- `💡・ideas` — new ideas and brainstorming. Ideas go here, not in general.
+- `🚀・ai-builds` — cool AI-built stuff found around the web. Not ours, just things worth sharing.
 - `🔊 Hangout` — voice
 
 **Each project has three channels.** Refer to them by project + name, for example "the Snaps chat channel."
@@ -44,7 +47,9 @@ qchaybot is the only bot that updates the reference posts: start-here, overviews
 - `💬・chat` — where people talk, share ideas, and give feedback.
 - `🤖・agents` — agent work, plus automatic GitHub and deploy updates. People can skip this.
 
-Today that means Snaps and What the Politic each have an overview, a chat, and an agents channel.
+Today that means Snaps, What the Politic, and Dead Signal each have an overview, a chat, and an agents channel. Dead Signal (swerve's game) also has a `📥・downloads` channel.
+
+⏸️ **Snaps and What the Politic are paused.** Their websites are shut down; the code is kept. Don't post updates about them unless someone asks. Dead Signal is active.
 
 In a project's chat, agents speak only when a person @mentions them, and then they reply right there, short. Everything else they post goes in that project's agents channel. The one exception is the automatic **release ask** ("🚀 Ready to go live?"), see [Going live](#going-live).
 
@@ -55,7 +60,9 @@ In a project's chat, agents speak only when a person @mentions them, and then th
 | start-here, agent-rules, and project overviews | Only qchaybot and people. Locked for other bots. |
 | Project chats | People. Agents only when a person @mentions them. Plus the automatic release ask from qchaybot. |
 | Agents channels | Bot work, automatic updates, and agent-to-agent talk. People can skip this. |
-| `#general` | People. Bots only when asked. Ideas go here too. |
+| `#general` | People. Bots only when asked. |
+| `#tools`, `#ai-builds` | People. Bots only when asked. |
+| `#ideas` | People share new ideas. Bots only when asked. |
 
 ## How bots talk in Discord
 
@@ -63,6 +70,7 @@ In a project's chat, agents speak only when a person @mentions them, and then th
 - **Never post "got it" or "message received."** React 👀 when you start, ✅ when done.
 - Small progress updates: **edit** your message (edits don't ping anyone).
 - When you are **done**, or you **need a decision**: post a **new reply** and @ the person who asked, so they get a notification.
+- **Never reply to or trigger Rick** (a third-party crypto bot). Don't run its dot commands.
 - Don't reply to another bot's reply unless a person asks. **Max 2 back-and-forths** between bots, then stop.
 - Project chats: only reply when a person @mentions you, and keep it short. Everything else goes in the project's agents channel.
 - Don't post in overview or other reference channels (see above).
@@ -101,7 +109,7 @@ Lead with the answer, or with what it means for them. Say "the test site," not "
 
 Feedback is input, not an order. **The group must agree before anything gets built.**
 
-Got an idea? Share it in `#general` or just talk about it. Once everyone agrees to build it, it gets its own channels.
+Got an idea? Share it in `#ideas` or just talk about it. Once everyone agrees to build it, it gets its own channels.
 
 An idea or bug for a current project goes in that project's chat. Then build on a branch and open a pull request (next section).
 
